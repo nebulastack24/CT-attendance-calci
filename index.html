@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AttendCalc</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="top-bar">
+      <h1>CT Attendance Calci</h1>
+    </div>
+
+    <p class="subtitle">
+      Credit Based Attendance Calculator
+    </p>
+
+    <!-- Semester Dropdown -->
+    <div class="glass-card">
+      <label>Select Semester</label>
+
+      <select id="semesterSelect">
+        <option value="">-- Choose Semester --</option>
+        <option value="1">Semester 1</option>
+        <option value="2">Semester 2</option>
+        <option value="3">Semester 3</option>
+        <option value="4">Semester 4</option>
+        <option value="5">Semester 5</option>
+        <option value="6">Semester 6</option>
+        <option value="7">Semester 7</option>
+        <option value="8">Semester 8</option>
+      </select>
+    </div>
+
+    <!-- Subject Cards -->
+    <div id="subjectsContainer" class="subjects-grid"></div>
+
+    <!-- Attendance Form -->
+    <div id="attendanceForm" class="glass-card hidden">
+
+      <h2 id="subjectTitle">Subject</h2>
+
+      <div class="input-group">
+        <label>Total Classes Conducted</label>
+        <input type="number" id="totalClasses" placeholder="Enter total classes">
+      </div>
+
+      <div class="input-group">
+        <label>Classes Absent</label>
+        <input type="number" id="absentClasses" placeholder="Enter absent classes">
+      </div>
+
+      <div class="btn-group">
+        <button id="calculateBtn">Calculate</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+
+    </div>
+
+    <!-- Result Card -->
+    <div id="resultCard" class="glass-card hidden">
+
+      <h2>Attendance Result</h2>
+
+      <div class="result-item">
+        <span>Attendance Percentage</span>
+        <h3 id="attendancePercentage">0%</h3>
+      </div>
+
+      <div class="progress-container">
+        <div id="progressBar"></div>
+      </div>
+
+      <div class="result-item">
+        <span>Safe Leaves Left</span>
+        <h3 id="safeLeaves">0</h3>
+      </div>
+
+      <div class="result-item">
+        <span>Status</span>
+        <h3 id="statusText">-</h3>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
